@@ -13,5 +13,7 @@ For specific project information, please contact us at pua-requests@usdigitalres
 
 For general information about USDR, please contact us at info@usdigitalresponse.org
 
+## Attribution
+This wiki was inspired heavily by the wonderful example provided by [Snowplow](https://github.com/snowplow/snowplow/wiki). 
 
 
