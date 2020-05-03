@@ -9,9 +9,9 @@ This wiki is the main source of documentation for stakeholders working with (or 
 | Introducing PAPUA - why we built it and what it does | About the open-source project, our community and how to contribute | A step-by-step guide to running PAPUA | Detailed technical documentation on PAPUA |
 
 ## Questions?
-For specific project information, please contact us at pua-requests@usdigitalresponse.org. 
+For specific project information, please contact us at pua-requests@usdigitalresponse.org
 
-For general information about USDR, please contact us at info@usdigitalresponse.org. 
+For general information about USDR, please contact us at info@usdigitalresponse.org
 
 
 
