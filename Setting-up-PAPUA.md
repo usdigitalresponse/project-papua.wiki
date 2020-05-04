@@ -1,6 +1,6 @@
 [**HOME**](Home) > [**PAPUA SETUP GUIDE**](Setting-up-papua)
 
-Setting up PAPUA is a six step process:
+Setting up PAPUA is a five step process:
 
 ## Prerequisites
 Before you can start using PAPUA, make sure you have access to and are familiar with the following:
