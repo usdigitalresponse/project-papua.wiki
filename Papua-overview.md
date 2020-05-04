@@ -9,7 +9,7 @@ PAPUA has been technically designed to:
 
 ### More information
 
-This project is a part of the [US Digital Response](https://www.usdigitalresponse.org/) network. See [[Project and Community|papua-project-and-community]] for information on the organization and our broader efforts.
+This project is a part of the [US Digital Response](https://www.usdigitalresponse.org/) network. See [[Project and Community|papua-project-and-usdr-community]] for information on the organization and our broader efforts.
 
 This wiki is the main source of documentation for developers working with (or contributing to) the PAPUA project. Sections include:
 * [[About PAPUA|Papua-overview]](this section) - introducing PAPUA, why we built it and what it does
