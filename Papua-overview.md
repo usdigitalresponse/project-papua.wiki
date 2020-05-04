@@ -13,7 +13,7 @@ This project is a part of the [US Digital Response](https://www.usdigitalrespons
 
 This wiki is the main source of documentation for developers working with (or contributing to) the PAPUA project. Sections include:
 * [[About PAPUA|Papua-overview]](this section) - introducing PAPUA, why we built it and what it does
-* [[Project and Community|Papua-project-and-community]] - the open-source project, our community and how to contribute
+* [[Project and Community|Papua-project-and-usdr-community]] - the open-source project, our community and how to contribute
 * [[Setup Guide|Setting-up-papua]] - a step-by-step guide to setting up and running PAPUA
 * [[Technical Documentation|Papua-technical-documentation]] - technical documentation on PAPUA and its five sub-systems
 
