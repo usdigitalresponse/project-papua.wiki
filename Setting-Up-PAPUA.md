@@ -4,9 +4,9 @@
 ### Initial Setup
 [[images/initial-setup.png]]
 ### Updating the Frontend
-[[images/setup-frontend.png]]
+[[images/updating-frontend.png]]
 ### Updating the Backend
-[[images/setup-backend.png]]
+[[images/updating-backend.png]]
 
 ## Prerequisites
 Before you can start using PAPUA, make sure you have access to and are familiar with the following:
