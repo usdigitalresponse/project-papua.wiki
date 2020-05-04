@@ -1,6 +1,12 @@
 [**HOME**](Home) > [**PAPUA SETUP GUIDE**](Setting-up-papua)
 
-Setting up PAPUA is a five step process:
+## Overview
+### Initial Setup
+[[images/initial-setup.png]]
+### Updating the Frontend
+[[images/setup-frontend.png]]
+### Updating the Backend
+[[images/setup-backend.png]]
 
 ## Prerequisites
 Before you can start using PAPUA, make sure you have access to and are familiar with the following:
