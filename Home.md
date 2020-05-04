@@ -4,7 +4,7 @@ This wiki is the main source of documentation for stakeholders working with (or 
 
 ## Quick Navigation
 
-| [About PAPUA](papua-overview) | [Project & Community](papua-project-and-community)       | [Setup Guide](Setting-up-papua) | [Technical Documentation](papua-technical-documentation)|
+| [About PAPUA](papua-overview) | [Project & Community](papua-project-and-usdr-community)       | [Setup Guide](Setting-up-papua) | [Technical Documentation](papua-technical-documentation)|
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
 | Introducing PAPUA - why we built it and what it does | About the open-source project, our community and how to contribute | A step-by-step guide to running PAPUA | Detailed technical documentation on PAPUA |
 
