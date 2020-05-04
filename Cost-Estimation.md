@@ -1,4 +1,3 @@
-# PAPUA Cost Estimation
 **Note: these estimates are for reference only. Please don’t make any important decisions based on this alone!**
 
 There are three components that will cost money:
