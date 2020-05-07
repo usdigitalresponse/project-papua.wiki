@@ -1,5 +1,5 @@
 ## Deploying with Github Pages
-This section covers deploying a standalone frontend using Github Pages. To deploy the complete service, please see [Setting Up PAPUA][setting-up-papua]
+This section covers deploying a standalone frontend using Github Pages. To deploy the complete service, please see [Setting Up PAPUA](setting-up-papua)
 
 With this method, you'll be able to quickly get your form hosted without having to configure AWS infrastructure or custom backend components. This method is great for standing up a self-guided qualifaction wizard, or if you want to use PAPUA templating with a non-AWS backend.
 

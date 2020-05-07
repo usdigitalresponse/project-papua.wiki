@@ -8,7 +8,7 @@
 ### Updating the Backend
 [[images/updating-backend.png]]
 
-This page will help you get the complete PAPUA system deployed via AWS Amplify. You can optionally deploy a standalone frontend with Github Pages. See more details and steps on the [Github Pages Setup][github-pages-setup] page.
+This page will help you get the complete PAPUA system deployed via AWS Amplify. You can optionally deploy a standalone frontend with Github Pages. See more details and steps on the [Github Pages Setup](Github-Pages-Setup) page.
 
 ## Prerequisites
 Before you can start using PAPUA, make sure you have access to and are familiar with the following:
