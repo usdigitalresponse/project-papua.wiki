@@ -2,7 +2,7 @@
 
 **Technical**  
 [Technical Overview](papua-technical-documentation)  
-[MVP System Design Doc](../about-papua/mvp-system-design-doc.pdf)
+<a href="https://github.com/usdigitalresponse/project-papua/wiki/abiut-papua/images/mvp-system-design-doc.png" target="_blank">MVP System Design Doc</a>  
 
 **Design**  
 [Design Overview](design-overview)
