@@ -1,14 +1,14 @@
 [**HOME**](Home) » [**TECHNICAL DOCUMENTATION**](papua-technical-documentation)
 
-**Technical**
+**Technical**  
 [Technical Overview](papua-technical-documentation)
 
-**Design**
+**Design**  
 [Design Overview](design-overview)
 
-**Security**
+**Security**  
 [Security Overview](security-overview)
 
-**Financial**
-[Financial Overview](financial-overview)
-[Cost Estimation](cost-estimation)
+**Financial**  
+[Financial Overview](financial-overview)  
+[Cost Estimation](cost-estimation)  
