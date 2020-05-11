@@ -14,8 +14,6 @@ Though PAPUA was designed to be entirely maintained and deployed via AWS Amplify
 to enable hosting from [Github Pages](https://pages.github.com/). This enabled NJ to quickly reconfigure and deploy the form (without the backend services).
 You can check out the Pages-hosted demo version [here.](https://usdigitalresponse.github.io/project-papua/).
 
-## Actions
-
 ## Project Boards
 [Project Boards](https://github.com/usdigitalresponse/project-papua/projects) enable us to publicly track work. We create issues
 that represent tasks that can be completed by one person in a reasonable amount of time (less than a day). These issues are 
