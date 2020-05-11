@@ -9,7 +9,7 @@ Check out the MVP demo at https://papua.usdigitalresponse.org/
 ## Planning
 In the early stages of this project we outlined design, tasks, and considerations using a catchall system design document. 
 We have since frozen this document and migrated much of the planning and exposition to Github. Check out the [Project Roadmap](project-roadmap) for more details, 
-or see the original <a href="https://github.com/usdigitalresponse/project-papua/wiki/about-papua/images/mvp-system-design-doc.png" target="_blank">MVP System Design Doc</a>.
+or see the original <a href="https://github.com/usdigitalresponse/project-papua/wiki/about-papua/mvp-system-design-doc.pdf" target="_blank">MVP System Design Doc</a>.
 
 ## AWS-first
 For the prototype, we’re focusing on leveraging AWS services with out-of-the-box utility. This approach excludes on-prem, 
