@@ -21,5 +21,5 @@ Project PAPUA is built and deployed using AWS Amplify, primarily to support fast
 - Tooling to build + upload Lambda deployment packages
 
 ## Design
-PAPUA's visual and UX design is intended to be inclusive. We use the [Grommet](https://v2.grommet.io/) design system to accomplish this goal. Check out the [design overview][design-overview] for more details.
+PAPUA's visual and UX design is intended to be inclusive. We use the [Grommet](https://v2.grommet.io/) design system to accomplish this goal. Check out the [design overview](design-overview) for more details.
 
