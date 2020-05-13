@@ -12,7 +12,7 @@ provide access after the fact.
 ## Pages
 Though PAPUA was designed to be entirely maintained and deployed via AWS Amplify, we receieved a request when working with New Jersey
 to enable hosting from [Github Pages](https://pages.github.com/). This enabled NJ to quickly reconfigure and deploy the form (without the backend services).
-You can check out the Pages-hosted demo version [here.](https://usdigitalresponse.github.io/project-papua/).
+You can check out the Pages-hosted demo version [here](https://usdigitalresponse.github.io/project-papua/).
 
 ## Project Boards
 [Project Boards](https://github.com/usdigitalresponse/project-papua/projects) enable us to publicly track work. We create issues
