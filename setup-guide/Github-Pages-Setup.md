@@ -1,3 +1,5 @@
+[**HOME**](Home) » [**PAPUA SETUP GUIDE**](Setting-up-papua) » [**Github Pages Setup**](github-pages-setup)
+
 ## Deploying with Github Pages
 This section covers deploying a standalone frontend using Github Pages. To deploy the complete service, please see [Setting Up PAPUA](setting-up-papua)
 

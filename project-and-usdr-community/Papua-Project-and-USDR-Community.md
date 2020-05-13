@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**PROJECT AND COMMUNITY**](project-and-usdr-community)
+[**HOME**](Home) » [**PROJECT AND COMMUNITY**](project-and-usdr-community)
 
 The Project PAPUA team works with the open source community to deliver this templated form service. We are a proud member of the US Digital Response network of and participate in developing, releasing and nurturing open source projects in response to COVID-19.
 

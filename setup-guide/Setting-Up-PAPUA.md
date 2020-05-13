@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**PAPUA SETUP GUIDE**](Setting-up-papua)
+[**HOME**](Home) » [**PAPUA SETUP GUIDE**](Setting-up-papua)
 
 ## Overview
 ### Initial Setup

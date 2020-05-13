@@ -1,3 +1,5 @@
+[**HOME**](Home) » [**TECHNICAL DOCUMENTATION**](papua-technical-documentation) » [**Design Overview**](design-overview) 
+
 # Design Overview
 PAPUA places the user at the center of design decisions. This section covers the processes and reasoning behind the 
 application's look and feel.

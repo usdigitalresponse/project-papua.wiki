@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**PAPUA OVERVIEW**](papua-overview)
+[**HOME**](Home) » [**PAPUA OVERVIEW**](papua-overview)
 
 [[images/system-diagram.png]]
 
