@@ -11,7 +11,7 @@ PAPUA's design is centered around providing easy access to the most users possib
 
 While many existing design systems were considered for implementation, the team ultimately decided upon Grommet, a React framework that was built from the ground up to be WCAG 2.0 compliant. The color palette was carefully considered and constrained to a minimal set with ample contrast to support people who may experience colorblindness in the form of protanopia, deuteranopia, or tritanopia. 
 
-**[[image/papua-color-palette.png]]**
+**[image/papua-color-palette.png]**
 
 Sizing of typography, and UI were slightly magnified from standard practice to provide better readability, as well as easier touch/click targets. Component states for all functional UI utilized across the form were also specced out to provide clearer affordances as well as support keyboard accessibility.
 
@@ -21,11 +21,15 @@ Sizing of typography, and UI were slightly magnified from standard practice to p
 
 ## Mobile-ready
 We've found that over 50% of users access government websites from their mobile devices. Many government websites are not designed
-with this kind of browsing in mind. PAPUA works well no matter how you're using it!
-[[images/mobile-responsive-highlight-shot.png]]
+with this kind of browsing in mind. PAPUA works well no matter how you're using it! The form was specced for 12, 8, and 4 column treatments (2 breakpoints) to accommodate desktop, tablet, and mobile experiences.
+[images/mobile-sample.png]
 
 ## Understandable
-A lot of unemployment forms we reviewed shared a common flaw - they're very confusing! PAPUA's clears up the interface: 
+A lot of unemployment forms we reviewed shared a common flaw - they're very confusing! PAPUA's form clears up the interface to provide a more intuitive and seamless experience: 
 - form sections flow logically from one to another
 - a progress bar helps the user understand how long it will take to finish
-- conditional questions are hidden to cut down on the clutter
+- persistent section links orient the user within the form, as well as provide easy access to prior sections
+- conditional questions are hidden to cut down on clutter, and only populate the form when necessary
+- the form can be toggled between English, Spanish, and Chinese languages to further accessibility
+- contextual inline error messages ensure users' answers are correctly formatted for submission
+- our review and submit page provides a validation UI that ensures users have full visibility into their answers, and are confident in their submission before sending it off. This cuts down on the incidence of incomplete or erroneous submissions which can delay the delivery of crucial benefits.
