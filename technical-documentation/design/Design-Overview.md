@@ -26,10 +26,11 @@ with this kind of browsing in mind. PAPUA works well no matter how you're using 
 
 ## Understandable
 A lot of unemployment forms we reviewed shared a common flaw - they're very confusing! PAPUA's form clears up the interface to provide a more intuitive and seamless experience: 
-- form sections flow logically from one to another
-- a progress bar helps the user understand how long it will take to finish
-- persistent section links orient the user within the form, as well as provide easy access to prior sections
-- conditional questions are hidden to cut down on clutter, and only populate the form when necessary
-- the form can be toggled between English, Spanish, and Chinese languages to further accessibility
-- contextual inline error messages ensure users' answers are correctly formatted for submission
-- our review and submit page provides a validation UI that ensures users have full visibility into their answers, and are confident in their submission before sending it off. This cuts down on the incidence of incomplete or erroneous submissions which can delay the delivery of crucial benefits!
+- Form sections flow logically from one to another.
+- A progress bar helps the user understand how long it will take to finish.
+- Persistent section links orient the user within the form, as well as provide easy access to prior sections.
+- Conditional questions are hidden to cut down on clutter, and only populate the form when necessary.
+- The form can be toggled between English, Spanish, and Chinese languages to further accessibility.
+- Built in file uploader to help users easily and quickly include required documentation.
+- Contextual inline error messages ensure users' answers are correctly formatted for submission.
+- Our review and submit page provides a validation UI that ensures users have full visibility into their answers, and are confident in their submission before sending it off. This cuts down on the incidence of incomplete or erroneous submissions which can delay the delivery of crucial benefits!
