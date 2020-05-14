@@ -22,7 +22,8 @@ Sizing of typography, and UI were slightly magnified from standard practice to p
 ## Mobile-ready
 We've found that over 50% of users access government websites from their mobile devices. Many government websites are not designed
 with this kind of browsing in mind. PAPUA works well no matter how you're using it! The form was specced for 12, 8, and 4 column treatments (2 breakpoints) to accommodate desktop, tablet, and mobile experiences.
-[images/mobile-sample.png]
+
+**[images/mobile-sample.png]**
 
 ## Understandable
 A lot of unemployment forms we reviewed shared a common flaw - they're very confusing! PAPUA's form clears up the interface to provide a more intuitive and seamless experience: 
