@@ -10,7 +10,7 @@ audience is every citizen - excluding users from design considerations is tantam
 PAPUA's design is centered around providing easy access to the most users possible. 
 
 While many existing design systems were considered for implementation, the team ultimately decided upon Grommet, a React framework that was built from the ground up to be WCAG 2.0 compliant. The color palette was carefully considered and constrained to a minimal set with ample contrast to support people who may experience colorblindness in the form of protanopia, deuteranopia, or tritanopia. 
-
+**[[image/papua-color-palette.png]]**
 
 Sizing of typography, and UI were slightly magnified from standard practice to provide better readability, as well as easier touch/click targets. Component states for all functional UI utilized across the form were also specced out to provide clearer affordances as well as support keyboard accessibility.
 
