@@ -6,7 +6,7 @@
 
 - All user input returned to the frontend is properly output encoded by default in React. There are no instances of [`dangerouslySetInnerHTML`](https://zhenyong.github.io/react/tips/dangerously-set-inner-html.html), which circumvents React’s default protections.
 - [Snyk vulnerability and dependency scanning](https://support.snyk.io/hc/en-us/articles/360004032117-GitHub-integration) runs on every PR to check for vulnerabilities in dependencies.
-- Trufflehog secrets detection has been ran to check for secrets in source.
+- [Trufflehog secrets detection](https://github.com/dxa4481/truffleHog) has been ran against the repository.
 
 ## Out of Scope
 - Denial of Service (DoS) Attack Vectors
